@@ -1,0 +1,147 @@
+body{
+background:#0b1120;
+font-family:Arial, Helvetica, sans-serif;
+color:white;
+}
+
+/* HERO SECTION */
+
+.hero{
+
+padding:140px 20px;
+
+background:linear-gradient(
+135deg,
+#6d5dfc,
+#46c2ff
+);
+
+border-radius:0 0 60px 60px;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+/* FLOATING CRYPTO ICONS */
+
+.crypto-icons{
+
+margin-top:40px;
+
+font-size:40px;
+
+opacity:0.4;
+
+display:flex;
+
+gap:40px;
+
+}
+
+.crypto-icons span{
+
+animation:float 6s infinite ease-in-out;
+
+}
+
+@keyframes float{
+
+0%{transform:translateY(0px)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0px)}
+
+}
+
+/* GLASS CARD (PREVIEW PANEL) */
+
+.glass-card{
+
+background:rgba(255,255,255,0.08);
+
+backdrop-filter:blur(12px);
+
+border-radius:15px;
+
+padding:20px;
+
+}
+
+/* PREVIEW COIN ROW */
+
+.preview-coin{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:10px 0;
+
+border-bottom:1px solid rgba(255,255,255,0.1);
+
+font-size:14px;
+
+}
+
+/* FEATURES SECTION */
+
+.features{
+
+background:#0f172a;
+
+}
+
+.feature-card{
+
+background:#1e293b;
+
+border-radius:15px;
+
+color:white;
+
+padding:25px;
+
+transition:0.3s;
+
+}
+
+.feature-card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 10px 20px rgba(0,0,0,0.4);
+
+}
+
+/* DASHBOARD */
+
+.dashboard{
+
+background:#020617;
+
+}
+
+/* COIN CARD */
+
+.card{
+
+background:#1e293b;
+
+border:none;
+
+color:white;
+
+border-radius:15px;
+
+transition:0.2s;
+
+}
+
+.card:hover{
+
+transform:translateY(-4px);
+
+}
